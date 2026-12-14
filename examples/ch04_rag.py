@@ -1,6 +1,6 @@
 """Example of Long-term memory (RAG)"""
 
-from tiny_agent import LLM, EmbeddingModel, RAGMemory, TinyAgent
+from tiny_agent import LLM, EmbeddingModel, RAGMemory, TinyAgent, Tools
 
 docs = [
     "Sarah works as a marine biologist studying coral reefs.",
@@ -16,7 +16,7 @@ docs = [
 ]
 
 mem = RAGMemory(EmbeddingModel(model="embeddinggemma"), docs)
-agent = TinyAgent(llm=LLM(model="gemma3:4b"), memory=mem)
+agent = TinyAgent(llm=LLM(model="gemma3:4b"), memory=mem, tools=Tools())
 
 response = agent.run("What is Sarah's favorite animal?")
 print(response)

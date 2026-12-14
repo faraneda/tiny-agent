@@ -7,8 +7,7 @@ A minimal, modular educational agent framework. Built iteratively while reading 
 Requires Python 3.11+ and [Ollama](https://ollama.com) for live examples. 
 
 ```bash
-pip install -e ".[dev]"
-pytest -q
+pip install -e .
 python examples/ch0x_example.py   # needs Ollama on localhost:11434
 ```
 

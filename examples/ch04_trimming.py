@@ -1,11 +1,11 @@
 """Example of trimming in short-term memory."""
 
-from tiny_agent import LLM, TinyAgent, TrimmingMemory
+from tiny_agent import LLM, TinyAgent, Tools, TrimmingMemory
 
 llm = LLM(model="gemma3:4b")
 
 memory = TrimmingMemory()
-agent = TinyAgent(llm=llm, memory=memory)
+agent = TinyAgent(llm=llm, memory=memory, tools=Tools())
 
 response_1 = agent.run("Hi! I'm reading 'An Illustrated Guide to AI Agents'.")
 response_2 = agent.run("There are many flamingos in this book, why?")
