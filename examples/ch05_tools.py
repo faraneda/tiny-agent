@@ -1,17 +1,8 @@
-"""Example of tool definition and tool usage."""
-import random
+"""Example of tool definition and tool usage. (without native tool calling, Gemma3)"""
 
-from tiny_agent import LLM, Memory, TinyAgent, Tools
+from tiny_agent import LLM, Memory, TinyAgent, Tools, get_weather, multiply
 
 llm = LLM("gemma3:4b")
-
-def multiply(a: str, b: str) -> float:
-    return float(a) * float(b)
-
-def get_weather(location: str) -> str:
-    temperature = random.randint(10, 30)
-    status = random.choice(["Sunny", "Cloudy", "Rainy"])
-    return f"Weather in {location}: {status}, {temperature}℃"
 
 tools = Tools()
 tools.add_tool("multiply", multiply, "Multiplies two numbers: multiply(a: str, b: str)")

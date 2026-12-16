@@ -11,4 +11,4 @@ pip install -e .
 python examples/ch0x_example.py   # needs Ollama on localhost:11434
 ```
 
-Ollama models used in examples: `gemma3:4b` (chat), `embeddinggemma` (embeddings). Change via `LLM(model=...)` / `EmbeddingModel(model=...)`.
+Ollama models used in examples: `gemma3:4b` (LLM without native tool calling),`gemma4:e2b` (LLM with native tool calling) `embeddinggemma` (embeddings). Change via `LLM(model=...)` / `EmbeddingModel(model=...)`.

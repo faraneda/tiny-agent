@@ -9,7 +9,8 @@ from tiny_agent.llm import LLM
 from tiny_agent.memory import Memory, SummarizationMemory, TrimmingMemory
 from tiny_agent.models import Response, Step
 from tiny_agent.rag import RAGMemory
-from tiny_agent.tool import Tools
+from tiny_agent.tool import NativeTools, Tools, tool_to_schema
+from tiny_agent.toolbox import get_weather, multiply
 from tiny_agent.trajectory import Trajectory
 
 __all__ = [
@@ -23,5 +24,9 @@ __all__ = [
     "Trajectory",
     "Response",
     "Step",
-    "Tools"
+    "Tools",
+    "NativeTools",
+    "tool_to_schema",
+    "multiply",
+    "get_weather"
 ]
